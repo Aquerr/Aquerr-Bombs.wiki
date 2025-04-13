@@ -25,9 +25,9 @@ This module let's you setup a keypad bomb which has following features:
 ```
 
 Code example:
+The simplest bomb
+`_myBombThing` = target object. Use `this` when in init EDEN field.
 ```
-// The simplest bomb
-// _myBombThing = target object. Use 'this' when in init EDEN field.
 [_myBombThing, 60, "2454"] call abombs_main_fnc_scroll_action_keypad_bomb; // Where _myBombThing is the target object reference.	
 
 [_myBombThing, 0, "123", true, "GrenadeHand"] call abombs_main_fnc_scroll_action_keypad_bomb;
