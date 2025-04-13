@@ -153,10 +153,14 @@ Registers all `Land_MetalBarrel_F`, `Land_GasTank_02_F` and `Barrel1` in the sce
 ```
 
 `["Land_MetalBarrel_F", "Land_GasTank_02_F", "Barrel1"]` - the class names to register
+
 `false` - do not delete object after explosion
+
 `DemoCharge_Remote_Ammo` - the type of explosion
 `10` - required number of hits
+
 `true` - number shots is fixed. You need 10 shots to trigger the explosion (and no less).
+
 `true` - execute command globally. Should be `true` or omitted almost always.
 ```
 [["Land_MetalBarrel_F", "Land_GasTank_02_F", "Barrel1"], false, "DemoCharge_Remote_Ammo", 10, true, true] call abombs_main_fnc_register_explosive_handlers_global;
