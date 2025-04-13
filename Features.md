@@ -16,11 +16,13 @@ This module let's you setup a keypad bomb which has following features:
 - Explodes on nearby explosions.
 
 ### Parameters
+```
 1: the thing that the script should be attached to
 2: NUMBER - the bomb time (0 = no time, the bomb will explode only on wrong code)
 3: STRING - the solution code
 4: BOOLEAN - if the boom should beep every second
 5: STRING - the explosion class name to use
+```
 
 Code example:
 ```
@@ -48,12 +50,14 @@ This module let's you setup a wire bomb which has following features:
 - Explodes on nearby explosions.
 
 ### Parameters
+```
 1: OBJECT - the thing that the script should be attached to
 2: NUMBER - optional, the bomb time (0 = no time, the bomb will explode only on wrong cable cut)
 3: BOOLEAN - if the bomb should beep every second
 4: STRING - optional, the wire sign (default "|"). Pass nil if you want to use the default sign.
 5: NUMBER - optional, the wires count (default 40). Pass nil if you want to use the default count.
 6: STRING - optional, the explosion class name to use
+```
 
 Code example:
 ```
@@ -79,12 +83,14 @@ For the latest documentation/examples see [Wire Bomb function file](https://gith
 This option lets you apply vulnerability to single object via its reference.
 
 #### Parameters
+```
 1: OBJECT - the object that should be registered as explosive.
 2: BOOL - if the wreck should be deleted after explosion.
 3: STRING - optional, the explosion class name to use
 4: NUMBER - optional, the number of required hits. Default: 5
 5: BOOLEAN - whether the number of hits is fixed or random. Default: random
 6: BOOLEAN - if initialize script globally.
+```
 
 Code example:
 // The simplest way. Simply put that line in object's init field in EDEN.
@@ -116,12 +122,14 @@ For the latest documentation/examples see [Wire Bomb function file](https://gith
 This option lets you apply vulnerability to multiple objects via class name. That means, all objects in the entire scenario of that class name will become vulnerable to shots and explosions. Super useful when you placed a lot of e.g. same barrels in EDEN and you want to make all of them vulnerable.
 
 #### Parameters
+```
 1: ARRAY - the array of class names to register as explosive objects.
 2: BOOL - if the wreck should be deleted after explosion.
 3: STRING - optional, the explosion class name to use
 4: NUMBER - optional, the number of required hits. Default: 5
 5: BOOLEAN - whether the number of hits is fixed or random. Default: random
 6: BOOLEAN - if initialize script globally.
+```
 
 Code example:
 
