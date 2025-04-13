@@ -107,7 +107,7 @@ This option lets you apply vulnerability to single object via its reference.
 
 **Code example:**
 
-// The simplest way. Simply put that line in object's init field in EDEN.
+The simplest way. Simply put that line in object's `init` field in EDEN.
 ```
 [this] call abombs_main_fnc_register_explosive_handlers_for_object;
 ```
