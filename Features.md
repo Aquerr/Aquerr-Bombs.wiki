@@ -2,6 +2,8 @@
 
 Here you can find full list of features with their code examples.
 
+***
+
 ## Keypad Bomb
 
 - [x] Zeus module
@@ -10,7 +12,8 @@ Here you can find full list of features with their code examples.
 This module let's you setup a keypad bomb which has following features:
 - Can be applied to any object.
 - Can be interacted with via scroll/ace action system. 
-- Defusable by entering a code via keyboard panel.
+- Can be defused by entering a code via keyboard panel (scroll/ace actions).
+- Can be given a serial number (not usable ATM but you can think about using it in your scenario, maybe tell players the solution code after they give you bomb's serial number)
 - Explodes on bad code.
 - Explodes when receiving a shot.
 - Explodes on nearby explosions.
@@ -34,6 +37,8 @@ The simplest bomb
 [_myBombThing, 0, "123", true, "DemoCharge_Remote_Ammo"] call abombs_main_fnc_scroll_action_keypad_bomb;
 ```
 For the latest documentation/examples see [Keypad Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_keypad_bomb.sqf).
+
+***
 
 ## Wire Bomb
 
@@ -60,18 +65,26 @@ This module let's you setup a wire bomb which has following features:
 ```
 
 Code example:
+The simplest bomb with timer set to 360 seconds
 ```
-// The simplest bomb with timer set to 360 seconds
 [myBombThing, 360] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
+```
 
-// A bomb with infinite timer. 
-// No beeping sound.
-// Wire sign = /
-// Wire count = 60
-// Explosion class name = ammo_Missile_Cruise_01
+A bomb with infinite timer. 
+
+No beeping sound.
+
+Wire sign = /
+
+Wire count = 60
+
+Explosion class name = ammo_Missile_Cruise_01
+```
 [myBombThing, 0, false, "/", 60, "ammo_Missile_Cruise_01"] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
 ```
 For the latest documentation/examples see [Wire Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_bomb_hint_text_image.sqf).
+
+***
 
 ## Shot/Explosion Vulnerable Object
 
@@ -92,7 +105,8 @@ This option lets you apply vulnerability to single object via its reference.
 6: BOOLEAN - if initialize script globally.
 ```
 
-Code example:
+**Code example:**
+
 // The simplest way. Simply put that line in object's init field in EDEN.
 ```
 [this] call abombs_main_fnc_register_explosive_handlers_for_object;
@@ -131,7 +145,7 @@ This option lets you apply vulnerability to multiple objects via class name. Tha
 6: BOOLEAN - if initialize script globally.
 ```
 
-Code example:
+**Code example:**
 
 Registers all `Land_MetalBarrel_F`, `Land_GasTank_02_F` and `Barrel1` in the scenario as shot/explosion vulnerable objects. They will explode when fired at or on nearby explosion.
 ```
