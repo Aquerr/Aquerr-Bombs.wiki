@@ -136,7 +136,7 @@ The simplest way. Simply put that line in object's `init` field in EDEN.
 [myVulnerableObject, false, "ammo_Missile_Cruise_01", 30, true] call abombs_main_fnc_register_explosive_handlers_for_object
 ```
 
-For the latest documentation/examples see [Wire Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_register_explosive_handlers_for_object.sqf).
+For the latest documentation/examples see [Vulnerable objects function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_register_explosive_handlers_for_object.sqf).
 
 ### Multiple Objects (via Class Name)
 
@@ -173,4 +173,4 @@ Registers all `Land_MetalBarrel_F`, `Land_GasTank_02_F` and `Barrel1` in the sce
 [["Land_MetalBarrel_F", "Land_GasTank_02_F", "Barrel1"], false, "DemoCharge_Remote_Ammo", 10, true, true] call abombs_main_fnc_register_explosive_handlers_global;
 ```
 
-For the latest documentation/examples see [Wire Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_register_explosive_handlers_global.sqf).
+For the latest documentation/examples see [Multiple Vulnerable Objects function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_register_explosive_handlers_global.sqf).
