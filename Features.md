@@ -7,7 +7,7 @@ Here you can find full list of features with their code examples.
 ## Keypad Bomb
 
 - [x] Zeus module
-- [ ] EDEN module
+- [x] EDEN module
 
 This module let's you setup a keypad bomb which has following features:
 - Can be applied to any object.
@@ -43,7 +43,7 @@ For the latest documentation/examples see [Keypad Bomb function file](https://gi
 ## Wire Bomb
 
 - [x] Zeus module
-- [ ] EDEN module
+- [x] EDEN module
 
 This module let's you setup a wire bomb which has following features:
 - Can be applied to any object.
@@ -89,7 +89,7 @@ For the latest documentation/examples see [Wire Bomb function file](https://gith
 ## Shot/Explosion Vulnerable Object
 
 - [x] Zeus module
-- [ ] EDEN module
+- [x] EDEN module
 
 ### Single Object
 
