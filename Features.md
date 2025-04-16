@@ -1,12 +1,10 @@
 # Features
 
-Here you can find full list of features with their code examples.
+Here you can find full list of features.
 
 ***
 
 [Keypad Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Keypad-Bomb)
-
-***
 
 ## Wire Bomb
 
