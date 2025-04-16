@@ -5,52 +5,7 @@ Here you can find full list of features.
 ***
 
 [Keypad Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Keypad-Bomb)
-
-## Wire Bomb
-
-- [x] Zeus module
-- [x] EDEN module
-
-This module let's you setup a wire bomb which has following features:
-- Can be applied to any object.
-- Can be interacted with via scroll/ace action system. 
-- Shows colored wires in "hint message". Player need to cut the wire color that occurs the most times.
-- Defusable by "cutting" the correct wire. (via scroll/ace action)
-- Explodes when cutting wrong wire.
-- Explodes when receiving a shot.
-- Explodes on nearby explosions.
-
-### Parameters
-```
-1: OBJECT - the thing that the script should be attached to
-2: NUMBER - optional, the bomb time (0 = no time, the bomb will explode only on wrong cable cut)
-3: BOOLEAN - if the bomb should beep every second
-4: STRING - optional, the wire sign (default "|"). Pass nil if you want to use the default sign.
-5: NUMBER - optional, the wires count (default 40). Pass nil if you want to use the default count.
-6: STRING - optional, the explosion class name to use
-```
-
-Code example:
-The simplest bomb with timer set to 360 seconds
-```
-[myBombThing, 360] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
-```
-
-A bomb with infinite timer. 
-
-No beeping sound.
-
-Wire sign = /
-
-Wire count = 60
-
-Explosion class name = ammo_Missile_Cruise_01
-```
-[myBombThing, 0, false, "/", 60, "ammo_Missile_Cruise_01"] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
-```
-For the latest documentation/examples see [Wire Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_bomb_hint_text_image.sqf).
-
-***
+[Wire Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Wire-Bomb)
 
 ## Shot/Explosion Vulnerable Object
 
