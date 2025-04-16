@@ -22,7 +22,7 @@ This module let's you setup a wire bomb which has following features:
 8: BOOL - optional, if the script should be run globally. Can be skipped in most cases. Default: true
 ```
 
-### Code example
+### Code examples
 
 The simplest bomb.
 ```
