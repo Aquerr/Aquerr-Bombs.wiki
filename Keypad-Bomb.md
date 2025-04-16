@@ -17,7 +17,7 @@ This module let's you setup a keypad bomb which has the following features:
 1: OBJECT - the thing that the script should be attached to
 2: NUMBER - optional, the bomb time (0 = no time, the bomb will explode only on wrong code). Default: 60 seconds
 3: STRING - optional, the solution code. Default: 000000
-4: BOOLEAN - optional, if the boom should beep every second. Default: true
+4: BOOL - optional, if the boom should beep every second. Default: true
 5: STRING - optional, the explosion class name to use. Default: DemoCharge_Remote_Ammo
 6: STRING - optional, the bombs's serial number. Not used by the mod. Feel free to use it how you want. Default: Unknown
 7: CODE - optional, after defuse function. Executed LOCALLY when bomb is defused. Passed parameters are ["_bomb", "_defuserPlayer"]. Default: {}
