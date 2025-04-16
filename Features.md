@@ -9,9 +9,6 @@ Here you can find full list of features.
 
 ## Shot/Explosion Vulnerable Object
 
-- [x] Zeus module
-- [x] EDEN module
-
 ### Single Object
 
 This option lets you apply vulnerability to single object via its reference.
