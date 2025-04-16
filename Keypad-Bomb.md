@@ -58,6 +58,6 @@ Sam as above but with custom serial number and after defuse function.
 For the latest documentation/examples see [Keypad Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_keypad_bomb.sqf).
 
 
-### Eden module
+### EDEN module
 
 To convert objects to keypad bombs, synchronize them with the module.
