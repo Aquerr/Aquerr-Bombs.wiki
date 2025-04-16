@@ -4,39 +4,7 @@ Here you can find full list of features with their code examples.
 
 ***
 
-## Keypad Bomb
-
-- [x] Zeus module
-- [x] EDEN module
-
-This module let's you setup a keypad bomb which has following features:
-- Can be applied to any object.
-- Can be interacted with via scroll/ace action system. 
-- Can be defused by entering a code via keyboard panel (scroll/ace actions).
-- Can be given a serial number (not usable ATM but you can think about using it in your scenario, maybe tell players the solution code after they give you bomb's serial number)
-- Explodes on bad code.
-- Explodes when receiving a shot.
-- Explodes on nearby explosions.
-
-### Parameters
-```
-1: the thing that the script should be attached to
-2: NUMBER - the bomb time (0 = no time, the bomb will explode only on wrong code)
-3: STRING - the solution code
-4: BOOLEAN - if the boom should beep every second
-5: STRING - the explosion class name to use
-```
-
-Code example:
-The simplest bomb
-`_myBombThing` = target object. Use `this` when in init EDEN field.
-```
-[_myBombThing, 60, "2454"] call abombs_main_fnc_scroll_action_keypad_bomb; // Where _myBombThing is the target object reference.	
-
-[_myBombThing, 0, "123", true, "GrenadeHand"] call abombs_main_fnc_scroll_action_keypad_bomb;
-[_myBombThing, 0, "123", true, "DemoCharge_Remote_Ammo"] call abombs_main_fnc_scroll_action_keypad_bomb;
-```
-For the latest documentation/examples see [Keypad Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_keypad_bomb.sqf).
+[Keypad Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Keypad-Bomb)
 
 ***
 
