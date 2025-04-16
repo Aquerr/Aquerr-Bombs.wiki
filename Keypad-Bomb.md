@@ -24,7 +24,7 @@ This module let's you setup a keypad bomb which has the following features:
 8: BOOL - optional, if the script should be run globally. Can be skipped in most cases. Default: true
 ```
 
-### Code example
+### Code examples
 
 The simplest bomb with default values.
 `_myBombThing` = target object. Use `this` when in init EDEN field.
