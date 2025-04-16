@@ -14,7 +14,7 @@ This module let's you setup a keypad bomb which has the following features:
 
 ### Parameters
 ```
-1: OBJECT - the thing that the script should be attached to
+1: OBJECT - required, the thing that the script should be attached to
 2: NUMBER - optional, the bomb time (0 = no time, the bomb will explode only on wrong code). Default: 60 seconds
 3: STRING - optional, the solution code. Default: 000000
 4: BOOL - optional, if the boom should beep every second. Default: true
