@@ -4,8 +4,8 @@ Here you can find full list of features.
 
 ***
 
-[Keypad Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Keypad-Bomb)
-[Wire Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Wire-Bomb)
+- [Keypad Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Keypad-Bomb)
+- [Wire Bomb](https://github.com/Aquerr/Aquerr-Bombs/wiki/Wire-Bomb)
 
 ## Shot/Explosion Vulnerable Object
 
