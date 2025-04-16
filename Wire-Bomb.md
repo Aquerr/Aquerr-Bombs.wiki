@@ -45,6 +45,7 @@ A bomb with following settings:
 ```
 
 Same as above but with custom after defuse function.
+```
 [
   myBombThing, 
   0, 
