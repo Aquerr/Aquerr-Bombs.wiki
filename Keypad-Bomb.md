@@ -29,12 +29,12 @@ This module let's you setup a keypad bomb which has the following features:
 The simplest bomb with default values.
 `_myBombThing` = target object. Use `this` when in init EDEN field.
 ```
-[_myBombThing, 60, "2454"] call abombs_main_fnc_scroll_action_keypad_bomb; // Where _myBombThing is the target object reference.	
+[_myBombThing, 60, "2454"] call abombs_main_fnc_init_keypad_bomb_full; // Where _myBombThing is the target object reference.	
 ```
 
 A keypad bomb with indefinite timer, solution code `123`, beeping sound and big explosion:
 ```
-[_myBombThing, 0, "123", true, "ammo_Missile_Cruise_01"] call abombs_main_fnc_scroll_action_keypad_bomb;
+[_myBombThing, 0, "123", true, "ammo_Missile_Cruise_01"] call abombs_main_fnc_init_keypad_bomb_full;
 ```
 
 Sam as above but with custom serial number and after defuse function.
@@ -52,10 +52,10 @@ Sam as above but with custom serial number and after defuse function.
        // Shows a notification to all players about who defused the bomb.
        ["TaskSucceeded", ["", format ["%1 defused the bomb!", name _defuser]]] remoteExec ["BIS_fnc_showNotification", _bomb];
   }
-] call abombs_main_fnc_scroll_action_keypad_bomb;
+] call abombs_main_fnc_init_keypad_bomb_full;
 ```
 
-For the latest documentation/examples see [Keypad Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_keypad_bomb.sqf).
+For the latest documentation/examples see [Keypad Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/keypad/fnc_init_keypad_bomb_full.sqf).
 
 
 ### EDEN module
