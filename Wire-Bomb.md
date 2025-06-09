@@ -26,12 +26,12 @@ This module let's you setup a wire bomb which has following features:
 
 The simplest bomb.
 ```
-[myBombThing] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
+[myBombThing] call abombs_main_fnc_init_wire_bomb_full;
 ```
 
 A bomb with timer set to `360 seconds`.
 ```
-[myBombThing, 360] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
+[myBombThing, 360] call abombs_main_fnc_init_wire_bomb_full;
 ```
 
 A bomb with following settings:
@@ -41,7 +41,7 @@ A bomb with following settings:
 - wire count = 60
 - explosion class name = ammo_Missile_Cruise_01
 ```
-[myBombThing, 0, false, "/", 60, "ammo_Missile_Cruise_01"] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
+[myBombThing, 0, false, "/", 60, "ammo_Missile_Cruise_01"] call abombs_main_fnc_init_wire_bomb_full;
 ```
 
 Same as above but with custom after defuse function.
@@ -59,10 +59,10 @@ Same as above but with custom after defuse function.
        // Shows a notification to all players about who defused the bomb.
        ["TaskSucceeded", ["", format ["%1 defused the bomb!", name _defuser]]] remoteExec ["BIS_fnc_showNotification", _bomb];
   }
-] call abombs_main_fnc_scroll_action_bomb_hint_text_image;
+] call abombs_main_fnc_init_wire_bomb_full;
 ```
 
-For the latest documentation/examples see [Wire Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_scroll_action_bomb_hint_text_image.sqf).
+For the latest documentation/examples see [Wire Bomb function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/wire/fnc_init_wire_bomb_full.sqf).
 
 ### EDEN module
 
