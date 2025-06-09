@@ -66,4 +66,4 @@ For the latest documentation/examples see [Wire Bomb function file](https://gith
 
 ### EDEN module
 
-To convert objects to keypad bombs, synchronize them with the module.
+To convert objects to wire bombs, synchronize them with the module.
