@@ -1,8 +1,7 @@
 ## Memory Bomb
 
 This module let's you setup a memory bomb which has following features:
-- Is very similar to the [Simon Game](https://en.wikipedia.org/wiki/Simon_(game))
-- Shows interface with 4 colored buttons. Those buttons flashes in certain order. Player needs to click colored buttons in the same order.
+- Shows interface with 4 colored buttons. Those buttons flashes in certain order. Player needs to click colored buttons in the same order. (It is very similar to the [Simon Game](https://en.wikipedia.org/wiki/Simon_(game)))
 - Can be configured with number of rounds. After each round, the sequence is increased by 1.
 - Can be applied to any object.
 - Can be interacted with via scroll/ace action system. 
