@@ -13,14 +13,14 @@ This module let's you setup a memory bomb which has following features:
 
 ### Parameters
 ```
-0: the thing that the script should be attached to
-1: NUMBER - the bomb time (0 = no time, the bomb will explode only on wrong code)
-2: BOOLEAN - if the boom should beep every second
-3: NUMBER - the number of rounds
-4: STRING - the explosion class name to use
-5: STRING - the bombs's serial number. Not used by the mod.
-6: CODE - after defuse function. Executed LOCALLY when bomb is defused. Passed parameters are ["_bomb", "_defuserPlayer"].
-7: BOOL - optional, if the script should be run globally. Can be skipped in most cases.
+1: the thing that the script should be attached to
+2: NUMBER - the bomb time (0 = no time, the bomb will explode only on wrong code)
+3: BOOLEAN - if the boom should beep every second
+4: NUMBER - the number of rounds
+5: STRING - the explosion class name to use
+6: STRING - the bombs's serial number. Not used by the mod.
+7: CODE - after defuse function. Executed LOCALLY when bomb is defused. Passed parameters are ["_bomb", "_defuserPlayer"].
+8: BOOL - optional, if the script should be run globally. Can be skipped in most cases.
 ```
 
 ### Code examples
@@ -41,14 +41,15 @@ A bomb with following settings:
 - number of rounds (max sequence length) = 7
 - explosion class name = ammo_Missile_Cruise_01
 ```
-[myBombThing, 0, 7, "ammo_Missile_Cruise_01"] call abombs_main_fnc_init_memory_bomb_full;
+[myBombThing, 0, false, 7, "ammo_Missile_Cruise_01"] call abombs_main_fnc_init_memory_bomb_full;
 ```
 
 Same as above but with custom after defuse function.
 ```
 [
   myBombThing, 
-  0, 
+  0,
+  false, 
   7, 
   "ammo_Missile_Cruise_01",
   {
