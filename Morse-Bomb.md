@@ -36,7 +36,7 @@ This module let's you setup a Morse bomb which has the following features:
 
 ### Code examples
 
-**NOTE: Run following scripts on the server side.**
+**:warning: NOTE: Run the following scripts on the server side.**
 
 The simplest bomb with default values.
 `_myBombThing` = target object. Use `this` when in init EDEN field.
