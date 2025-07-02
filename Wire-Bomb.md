@@ -12,14 +12,20 @@ This module let's you setup a wire bomb which has following features:
 
 ### Parameters
 ```
-1: OBJECT - required, the thing that the script should be attached to
-2: NUMBER - optional, the bomb time (0 = no time, the bomb will explode only on wrong cable cut). Default: 60
-3: BOOL - optional, if the bomb should beep every second. Default: true
+1: OBJECT - the thing that the script should be attached to
+2: NUMBER - optional, the bomb time (0 = no time, the bomb will explode only on wrong cable cut)
+3: BOOLEAN - if the bomb should beep every second
 4: STRING - optional, the wire sign (default "|"). Pass nil if you want to use the default sign.
-5: NUMBER - optional, the wires count (default 40). Pass nil if you want to use the default count.
-6: STRING - optional, the explosion class name to use. Default: DemoCharge_Remote_Ammo
-7: CODE - optional, after defuse function. Executed LOCALLY when bomb is defused. Passed parameters are ["_bomb", "_defuserPlayer"]. Default: {}
-8: BOOL - optional, if the script should be run globally. Can be skipped in most cases. Default: true
+5: NUMBER - optional, the wires count (default 40). Can't be less than 4. Pass nil if you want to use the default count.
+6: NUMBER - max (wrong) defuse attempts. Default: 1 
+7: STRING - optional, the explosion class name to use
+            // "ammo_Missile_Cruise_01" (very big)
+            // "helicopterExploBig" (big)
+            // "DemoCharge_Remote_Ammo" (medium)
+            // "APERSMine_Range_Ammo" (small)
+8: BOOL - if the bomb should NOT be vulnerable to shots and nearby explosions after successful defusal. Default: false
+9: CODE - optional, after defuse function. Executed LOCALLY when bomb is defused. Passed parameters are ["_bomb", "_defuserPlayer"]
+10: BOOL - optional, if the script should be run globally. Can be skipped in most cases.
 ```
 
 ### Code examples
@@ -39,20 +45,23 @@ A bomb with following settings:
 - no beeping sound
 - wire sign = /
 - wire count = 60
+- max defuse attempts = 1
 - explosion class name = ammo_Missile_Cruise_01
 ```
-[myBombThing, 0, false, "/", 60, "ammo_Missile_Cruise_01"] call abombs_main_fnc_init_wire_bomb_full;
+[myBombThing, 0, false, "/", 60, 1, "ammo_Missile_Cruise_01"] call abombs_main_fnc_init_wire_bomb_full;
 ```
 
-Same as above but with custom after defuse function.
+Same as above but with removed shot/explosions vulnerability after defuse and custom after defuse function.
 ```
 [
-  myBombThing, 
-  0, 
-  false, 
-  "/", 
-  60, 
-  "ammo_Missile_Cruise_01",
+  myBombThing,                   // the bomb
+  0,                             // the bomb time
+  false,                         // should beep?
+  "/",                           // the wire sign
+  60,                            // the wire count
+  1,                             // the max defuse attempts
+  "ammo_Missile_Cruise_01",      // the explosion class
+  true,                          // should the shot/explosion vulnerability be removed on defuse?
   {
        params ["_bomb", "_defuser"];
 
