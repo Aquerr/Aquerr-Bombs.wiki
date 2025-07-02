@@ -30,6 +30,8 @@ This module let's you setup a wire bomb which has following features:
 
 ### Code examples
 
+**:warning: NOTE: Run the following scripts on the server side.**
+
 The simplest bomb.
 ```
 [myBombThing] call abombs_main_fnc_init_wire_bomb_full;
