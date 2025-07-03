@@ -1,6 +1,6 @@
 ## Morse Bomb
 
-This bomb requires knowledge about International Morse Code (with 26 letters and 10 numerals). Ref: https://en.wikipedia.org/wiki/Morse_code
+This bomb requires knowledge about International Morse Code (with 26 letters and 10 numerals + whitespace/space). Ref: https://en.wikipedia.org/wiki/Morse_code
 A player need to decode the message and enter the solution message prepared by mission creator or game master.
 
 ### Features
