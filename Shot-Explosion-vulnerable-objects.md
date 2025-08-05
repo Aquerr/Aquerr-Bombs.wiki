@@ -1,5 +1,3 @@
-# Shot/Explosion Vulnerable Object
-
 ## Single Object
 
 This option lets you apply vulnerability to single object via its reference.
@@ -49,7 +47,7 @@ For the latest documentation/examples see [Vulnerable objects function file](htt
 
 ___
 
-### Multiple Objects (via Class Name)
+## Multiple Objects (via Class Name)
 
 This option lets you apply vulnerability to multiple objects via class name. That means, all objects in the entire scenario of that class name will become vulnerable to shots and explosions. Super useful when you placed a lot of e.g. same barrels in EDEN and you want to make all of them vulnerable.
 
