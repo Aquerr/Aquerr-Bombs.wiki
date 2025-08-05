@@ -1,6 +1,6 @@
-## Shot/Explosion Vulnerable Object
+# Shot/Explosion Vulnerable Object
 
-### Single Object
+## Single Object
 
 This option lets you apply vulnerability to single object via its reference.
 
