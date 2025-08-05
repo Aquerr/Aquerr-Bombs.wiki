@@ -47,6 +47,8 @@ The simplest way. Simply put that line in object's `init` field in EDEN.
 
 For the latest documentation/examples see [Vulnerable objects function file](https://github.com/Aquerr/Aquerr-Bombs/blob/master/addons/main/functions/fnc_register_explosive_handlers_for_object.sqf).
 
+___
+
 ### Multiple Objects (via Class Name)
 
 This option lets you apply vulnerability to multiple objects via class name. That means, all objects in the entire scenario of that class name will become vulnerable to shots and explosions. Super useful when you placed a lot of e.g. same barrels in EDEN and you want to make all of them vulnerable.
