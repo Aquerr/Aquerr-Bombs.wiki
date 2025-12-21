@@ -57,7 +57,7 @@ A keypad bomb with indefinite timer, solution code `123`, only one defuse attemp
   "ammo_Missile_Cruise_01",            // explosion class
   true,                                // remove shot/explosion vulnerability after successful defuse?
   "KWX123-334-99",                     // serial number
-  "CLASSIC"                            // GUI type
+  "CLASSIC",                            // GUI type
   {
        params ["_bomb", "_defuser"];
 
